@@ -1,0 +1,16 @@
+img {
+    max-width: 250px;
+    border: 5px solid #007bff;
+  }
+
+.custom-navbar{
+  background-color: rgb(19, 109, 145);
+}
+
+.custom-navbar-2{
+  background-color: rgb(60, 184, 201);
+}
+  
+.nav-link{
+  color: rgb(255, 255, 255);
+}

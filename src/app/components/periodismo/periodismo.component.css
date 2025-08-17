@@ -1,0 +1,55 @@
+.pdf-wrapper {
+    position: relative;
+    width: 100%;
+    height: 80vh; /* altura para mostrar la barra superior del visor de Drive */
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+  }
+  
+  .pdf-wrapper iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+  }
+  
+  
+  
+  /* Texto más grande y centrado */
+  .descripcion {
+    font-size: 24px; /* Aumenta el tamaño del texto */
+    font-weight: bold; /* Hace el texto más grueso */
+    color: #333; /* Color oscuro para mejor lectura */
+    text-align: center; /* Asegura que esté centrado */
+  }
+
+  .download-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background-color: #556d86;
+    color: #fff;
+    font-weight: 500;
+    padding: 0.6rem 1.2rem;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: background-color 0.3s, transform 0.2s;
+    box-shadow: 0 4px 12px rgba(0, 123, 255, 0.2);
+  }
+  
+  .download-btn:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+  }
+  
+  .download-btn:active {
+    transform: scale(0.98);
+  }
+  
+  .download-btn .icon {
+    font-size: 1.2rem;
+  }
+  
+  

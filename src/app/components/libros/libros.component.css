@@ -1,0 +1,15 @@
+/* Hace que la imagen sea más pequeña */
+.img-small {
+    width: 50%;  /* Reduce el tamaño al 50% del contenedor */
+    max-width: 300px; /* Máximo de 300px para evitar que sea demasiado grande */
+    height: auto;
+  }
+  
+  /* Texto más grande y centrado */
+  .descripcion {
+    font-size: 24px; /* Aumenta el tamaño del texto */
+    font-weight: bold; /* Hace el texto más grueso */
+    color: #333; /* Color oscuro para mejor lectura */
+    text-align: center; /* Asegura que esté centrado */
+  }
+  

@@ -1,0 +1,18 @@
+    .descripcion {
+        white-space: pre-line;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+      }
+      
+      .d-flex.flex-column img {
+        width: 80%; /* Ajusta el tamaño de las imágenes adicionales */
+      }
+
+      hr {
+        border: none;
+        border-top: 2px solid #0077ff;
+        margin-left: 0;
+      }
